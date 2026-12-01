@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "updatedAt": "2026-12-01T07:34:40+08:00",
+ "updatedAt": "2026-12-01T19:34:20+08:00",
  "categories": {
   "model": "大模型产业",
   "app": "AI应用产业",
@@ -8,6 +8,65 @@
  },
  "disclaimer": "公开资料整理，不涉及投资意见",
  "batches": [
+  {
+   "slot": "evening",
+   "label": "晚间 20:00",
+   "fetchedAt": "2026-12-01T19:34:20+08:00",
+   "window": [
+    "2026-12-01T08:00+08:00",
+    "2026-12-01T19:34+08:00"
+   ],
+   "categories": {
+    "model": [
+     {
+      "title": "百度开源文心Unlimited SVG，图像转可编辑矢量图",
+      "body": "12月1日，百度在HuggingFace和GitHub开源文心Unlimited SVG，可像画师临摹一样逐笔复刻原始图像并输出可编辑SVG矢量图。模型为MoE架构，激活参数约0.5B，可实时生成超过10000个Token的复杂SVG内容，可本地运行。",
+      "source": "雷峰网",
+      "url": "https://www.leiphone.com/category/industrynews/gu8oO7GkK7kxTTHG.html",
+      "publishedAt": "2026-12-01 11:26"
+     }
+    ],
+    "app": [
+     {
+      "title": "QuestMobile：AI办公月活近2亿，千问办公居首",
+      "body": "12月1日，QuestMobile发布《2026中国办公AI Agent行业研究报告》：2026年10月AI办公赛道多端月活达1.93亿，较7月增长84.4%。千问办公以4670.9万月活居首，WorkBuddy为3666.5万，豆包工作为1926.3万。",
+      "source": "财闻网",
+      "url": "https://www.caiwennews.com/article/1726609.shtml",
+      "publishedAt": "2026-12-01 10:58"
+     }
+    ],
+    "funding": [
+     {
+      "title": "AI并购平台Aries Global获5亿美元非稀释性融资",
+      "body": "12月1日，AI软件整合平台Aries Global获General Catalyst旗下Customer Value Fund提供的5亿美元非稀释性收购融资，基金按所购企业收入分成。公司已收购逾10家B2B软件公司，正洽谈一家年经常性收入2.5亿美元的标的。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "publishedAt": "2026-12-01"
+     },
+     {
+      "title": "印度政府领投大模型公司Soket AI 2700万美元种子轮",
+      "body": "12月1日，印度大模型初创公司Soket AI完成2700万美元种子轮，印度政府通过IndiaAI Mission提供约2100万美元（以算力和存储为主），Bajaj Finserv等投资600万美元。其Eka-1模型参数为263亿，公司正洽谈逾2亿美元新融资。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions",
+      "publishedAt": "2026-12-01 16:30"
+     },
+     {
+      "title": "工业机器人公司Sunrise Robotics完成4000万美元A轮",
+      "body": "12月1日，斯洛文尼亚AI工业机器人公司Sunrise Robotics完成4000万美元A轮融资（股权加债务），Atomico领投，Plural、Seedcamp、Speedinvest等参投。资金将用于扩大工作站部署、拓展电子制造以外的行业及欧洲团队。",
+      "source": "Tech.eu",
+      "url": "https://tech.eu/2026/12/01/sunrise-robotics-raises-40m",
+      "publishedAt": "2026-12-01 18:44"
+     },
+     {
+      "title": "能源安装AI智能体公司Reonic完成逾4000万欧元B轮",
+      "body": "12月1日，德国能源安装商AI操作系统公司Reonic完成逾4000万欧元B轮融资，Lazard Elaia Capital领投，Acton Capital、Rabo Investments参投，累计融资5700万欧元。公司客户超4500家，资金将用于开发AI智能体并拓展德英市场。",
+      "source": "Tech Funding News",
+      "url": "https://techfundingnews.com/reonic-raises-e40m-series-b-led-by-lazard-elaia-capital-to-bring-ai-agents-to-energy-installers/",
+      "publishedAt": "2026-12-01 15:00"
+     }
+    ]
+   }
+  },
   {
    "slot": "morning",
    "label": "早间 08:00",
