@@ -1,6 +1,6 @@
 {
- "date": "2026-12-01",
- "updatedAt": "2026-12-01T19:34:20+08:00",
+ "date": "2026-12-02",
+ "updatedAt": "2026-12-02T07:38:56+08:00",
  "categories": {
   "model": "大模型产业",
   "app": "AI应用产业",
@@ -9,147 +9,81 @@
  "disclaimer": "公开资料整理，不涉及投资意见",
  "batches": [
   {
-   "slot": "evening",
-   "label": "晚间 20:00",
-   "fetchedAt": "2026-12-01T19:34:20+08:00",
+   "slot": "morning",
+   "label": "早间 08:00",
+   "fetchedAt": "2026-12-02T07:38:56+08:00",
    "window": [
-    "2026-12-01T08:00+08:00",
-    "2026-12-01T19:34+08:00"
+    "2026-12-01T20:00+08:00",
+    "2026-12-02T07:38+08:00"
    ],
    "categories": {
     "model": [
      {
-      "title": "百度开源文心Unlimited SVG，图像转可编辑矢量图",
-      "body": "12月1日，百度在HuggingFace和GitHub开源文心Unlimited SVG，可像画师临摹一样逐笔复刻原始图像并输出可编辑SVG矢量图。模型为MoE架构，激活参数约0.5B，可实时生成超过10000个Token的复杂SVG内容，可本地运行。",
-      "source": "雷峰网",
-      "url": "https://www.leiphone.com/category/industrynews/gu8oO7GkK7kxTTHG.html",
-      "publishedAt": "2026-12-01 11:26"
-     }
-    ],
-    "app": [
+      "title": "亚马逊发布首个开放权重模型Ergo，参数达1.1万亿",
+      "body": "12月1日，亚马逊在AWS re:Invent上发布开放权重模型Amazon Ergo，主打智能体编程与专业办公任务，采用1.1万亿参数混合专家架构、每token激活550亿参数；在Bedrock上定价为每百万输入/输出token 1美元/3美元，许可允许免费运行、微调、修改和再分发。（IT Pro）",
+      "source": "IT Pro",
+      "url": "https://www.itpro.com/artificial-intelligence/generative-ai/aws-unveils-amazon-ergo-a-new-open-weight-ai-model-for-agentic-coding-tasks",
+      "publishedAt": "2026-12-02 01:45"
+     },
      {
-      "title": "QuestMobile：AI办公月活近2亿，千问办公居首",
-      "body": "12月1日，QuestMobile发布《2026中国办公AI Agent行业研究报告》：2026年10月AI办公赛道多端月活达1.93亿，较7月增长84.4%。千问办公以4670.9万月活居首，WorkBuddy为3666.5万，豆包工作为1926.3万。",
-      "source": "财闻网",
-      "url": "https://www.caiwennews.com/article/1726609.shtml",
-      "publishedAt": "2026-12-01 10:58"
-     }
-    ],
-    "funding": [
+      "title": "英伟达联合SpaceX发布太空算力平台Kyber Galaxy",
+      "body": "12月1日，英伟达在华盛顿GTC大会发布与SpaceX联合设计的Kyber Galaxy，即面向轨道计算的Vera Rubin NVL72，算力密度与地面版相同、体积约为其三分之一，首次部署计划于2027年；同时推出开源地理空间基础模型工具包GeoNeMo。（Via Satellite）",
+      "source": "Via Satellite",
+      "url": "https://www.satellitetoday.com/technology/2026/12/01/nvidia-debuts-computing-platform-for-space-working-with-spacex/",
+      "publishedAt": "2026-12-02 06:06"
+     },
      {
-      "title": "AI并购平台Aries Global获5亿美元非稀释性融资",
-      "body": "12月1日，AI软件整合平台Aries Global获General Catalyst旗下Customer Value Fund提供的5亿美元非稀释性收购融资，基金按所购企业收入分成。公司已收购逾10家B2B软件公司，正洽谈一家年经常性收入2.5亿美元的标的。",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "title": "亚马逊推出推理芯片Trainium3SR，Trainium4明年下半年推出",
+      "body": "12月1日，亚马逊发布推理芯片Trainium3SR，Ergo Turbo模式在其上输出速度最高达每秒2200个token，目前为有限预览；Ergo在Bedrock上常规输出速度超过每秒400个token。亚马逊称Trainium4预计2027年下半年推出，计算性能为Trainium3的10倍。（Tbreak）",
+      "source": "Tbreak",
+      "url": "https://tbreak.com/amazon-ergo-open-weight-ai-model-trainium3sr/",
+      "publishedAt": "2026-12-02 02:31"
+     },
+     {
+      "title": "英伟达CFO：未见AI资本开支见顶迹象，需求仍超供给",
+      "body": "12月1日，英伟达CFO Colette Kress在瑞银投资者活动上表示，没有数据显示超大规模云厂商的AI资本开支将在2027年或2028年见顶，云厂商反馈需求仍超过供给，出口管制并未对公司造成实质影响。（财闻）",
+      "source": "财闻",
+      "url": "http://k.sina.com.cn/article_5953740931_162dee083067046xpg.html",
       "publishedAt": "2026-12-01"
      },
      {
-      "title": "印度政府领投大模型公司Soket AI 2700万美元种子轮",
-      "body": "12月1日，印度大模型初创公司Soket AI完成2700万美元种子轮，印度政府通过IndiaAI Mission提供约2100万美元（以算力和存储为主），Bajaj Finserv等投资600万美元。其Eka-1模型参数为263亿，公司正洽谈逾2亿美元新融资。",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions",
-      "publishedAt": "2026-12-01 16:30"
-     },
-     {
-      "title": "工业机器人公司Sunrise Robotics完成4000万美元A轮",
-      "body": "12月1日，斯洛文尼亚AI工业机器人公司Sunrise Robotics完成4000万美元A轮融资（股权加债务），Atomico领投，Plural、Seedcamp、Speedinvest等参投。资金将用于扩大工作站部署、拓展电子制造以外的行业及欧洲团队。",
-      "source": "Tech.eu",
-      "url": "https://tech.eu/2026/12/01/sunrise-robotics-raises-40m",
-      "publishedAt": "2026-12-01 18:44"
-     },
-     {
-      "title": "能源安装AI智能体公司Reonic完成逾4000万欧元B轮",
-      "body": "12月1日，德国能源安装商AI操作系统公司Reonic完成逾4000万欧元B轮融资，Lazard Elaia Capital领投，Acton Capital、Rabo Investments参投，累计融资5700万欧元。公司客户超4500家，资金将用于开发AI智能体并拓展德英市场。",
-      "source": "Tech Funding News",
-      "url": "https://techfundingnews.com/reonic-raises-e40m-series-b-led-by-lazard-elaia-capital-to-bring-ai-agents-to-energy-installers/",
-      "publishedAt": "2026-12-01 15:00"
-     }
-    ]
-   }
-  },
-  {
-   "slot": "morning",
-   "label": "早间 08:00",
-   "fetchedAt": "2026-12-01T07:34:40+08:00",
-   "window": [
-    "2026-11-30T20:00+08:00",
-    "2026-12-01T07:34+08:00"
-   ],
-   "categories": {
-    "model": [
-     {
-      "title": "Anthropic将下一代模型预训练推迟至少六周",
-      "body": "11月30日，Anthropic CEO Dario Amodei发文称，公司将下一代模型预训练由11月推迟至明年1月，以加强权重安全与对齐质量，并已将100余名技术人员调往对齐、安全等项目；他同时呼吁立法，对越过能力阈值且缺乏相应安全措施的模型限制训练或部署。",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-      "publishedAt": "2026-11-30 23:59"
-     },
-     {
-      "title": "OpenAI提议为超级智能设定逐步演进的能力上限",
-      "body": "11月30日，OpenAI发布由Sam Altman与Greg Brockman署名的文章《People Must Remain In Control Of The Future》，提议建立共同标准，对AI相对人类的智能水平设定逐步演进的限制，并要求越过能力阈值前先证明保障措施充分；文章未给出具体阈值。",
-      "source": "OfficeChai",
-      "url": "https://officechai.com/ai/standards-should-determine-how-smart-ai-is-allowed-to-become-relative-to-people-says-openai/",
-      "publishedAt": "2026-12-01 03:16"
-     },
-     {
-      "title": "英伟达将在2030年前向以色列部署逾20万颗AI芯片",
-      "body": "当地时间11月30日，英伟达宣布未来四年将向以色列AI数据中心供应超20万颗AI芯片，由Crusoe、Highrise AI、Nebius、SDS AI四家企业分阶段部署，预计2030年前完成；交易金额未披露，项目整体预计耗资数十亿美元。",
+      "title": "谷歌拟扩大TPU第三方分销，已与甲骨文等合作",
+      "body": "12月2日，谷歌AI基础设施负责人Amin Vahdat表示，谷歌已与甲骨文及黑石支持的Crux AI合作销售TPU芯片，预计未来将建立更多第三方分销合作伙伴关系，与英伟达展开竞争。（财联社）",
       "source": "财联社",
-      "url": "https://tech.ifeng.com/c/8yTRNMVG8nc",
-      "publishedAt": "2026-12-01 04:46"
-     },
-     {
-      "title": "英伟达扩大出口管制合规计划，新设首席合规官",
-      "body": "11月30日，英伟达宣布扩大国家安全与出口管制合规计划：新设向CEO和董事会汇报的首席合规官，要求美国境外新兴云服务商使用Fleet Intelligence核验工具（目前覆盖超10万块数据中心GPU），并在全球执行美国商务部新的远程访问规则。",
-      "source": "英伟达官方新闻稿",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
-      "publishedAt": "2026-11-30"
+      "url": "http://finance.sina.com.cn/roll/2026-12-02/doc-inkasitw9556300.shtml",
+      "publishedAt": "2026-12-02"
      }
     ],
     "app": [
      {
-      "title": "AWS推出AI原生Quick Docs、Sheets和Slides",
-      "body": "11月30日，AWS为智能体办公平台AWS Quick推出AI原生的Quick Docs、Quick Sheets和Quick Slides，AI智能体可直接更新内容、批注并留下修订痕迹。Quick Docs于12月开启预览，Sheets和Slides于2027年1月跟进；AWS Quick起价每用户每月20美元。",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-      "publishedAt": "2026-11-30 21:47"
+      "title": "AWS推出智能体规则引擎Greenlight与Bedrock Gateway",
+      "body": "12月1日，AWS在re:Invent发布Greenlight预览版，可将自然语言规则转为确定性规则并在智能体外部拦截违规操作，达美航空等计划采用，Salesforce、ServiceNow将接入；同时推出Bedrock Gateway，支持按用户设消费上限并按任务复杂度智能选择模型，AWS称成本可降40%至50%。（Tbreak）",
+      "source": "Tbreak",
+      "url": "https://tbreak.com/aws-reinvent-2026-keynote-announcements-matt-garman/",
+      "publishedAt": "2026-12-02 00:55"
      },
      {
-      "title": "普华永道与AWS签三年协议，共推企业级智能体AI",
-      "body": "11月30日，普华永道与AWS签署为期三年的战略合作协议，称为双方迄今最大规模合作；普华永道将成立Intelligent Cloud Group，首批覆盖美国、英国、德国、澳大利亚和印度，聚焦医药与生命科学、医疗、银行与资本市场等行业的智能体AI落地。",
-      "source": "普华永道官方新闻稿",
-      "url": "https://www.pwc.com/gx/en/news-room/press-releases/2026/pwc-and-aws-to-accelerate-enterprise-scale-agentic-ai.html",
-      "publishedAt": "2026-11-30 21:23"
-     },
-     {
-      "title": "AWS Marketplace支持AI智能体代为采购软件",
-      "body": "11月30日re:Invent首日，AWS推出Marketplace智能体采购功能，AI智能体可在客户设定的规则内查找、评估和购买软件，部分产品可在支出上限内通过x402协议付款，每笔交易记录在CloudTrail并需人工确认。",
-      "source": "The Stack",
-      "url": "https://www.thestack.technology/re-invent-day-1-aws-wants-a-bite-of-microsoft-office-neptune-gives-agents-baby-graphs-and-more/",
-      "publishedAt": "2026-12-01 03:47"
+      "title": "CrowdStrike扩大与AWS战略合作，布局AI应用安全",
+      "body": "美东时间12月1日，CrowdStrike在AWS re:Invent 2026期间宣布扩大与AWS的战略合作，将在技术、投资和市场推广方面投入数十亿美元级资源，共同布局AI应用安全；双方此前已互为客户。（财联社）",
+      "source": "财联社",
+      "url": "http://k.sina.com.cn/article_5953466437_162dab0450670bj64r.html",
+      "publishedAt": "2026-12-02"
      }
     ],
     "funding": [
      {
-      "title": "Vuon完成1000万美元种子轮，校验AI数据智能体答案",
-      "body": "11月30日，由Stripe前员工创立的Vuon宣布完成1000万美元种子轮融资，Nat Friedman与Daniel Gross领投，Shine Capital等跟投；公司为企业AI数据智能体生成的数据库查询和答案提供校验，资金将用于招聘、销售体系和扩充校验能力。",
-      "source": "Unite.AI",
-      "url": "https://www.unite.ai/vuon-raises-10m-seed-to-expand-checks-on-ai-agent-answers/",
-      "publishedAt": "2026-12-01 01:36"
+      "title": "AI数据公司Eon获2.5亿美元融资，估值70亿美元",
+      "body": "12月1日，云备份及AI数据公司Eon宣布完成2.5亿美元融资，估值70亿美元，由Georgian领投，红杉资本、Lightspeed、Greenoaks和Elad Gil等老股东跟投；约一年前其3亿美元D轮估值为40亿美元。公司称已有500家企业使用其产品。（TechCrunch）",
+      "source": "TechCrunch",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ai-data-startup-eon-raises-193852101.html",
+      "publishedAt": "2026-12-02 03:38"
      },
      {
-      "title": "安全智能体公司Rival完成1000万美元种子轮",
-      "body": "11月30日，Rival Security结束隐身并宣布完成1000万美元种子轮融资，CRV领投，Maple Capital、Vercel CEO Guillermo Rauch等参投；公司提供100余个用于漏洞调查与告警分诊的安全AI智能体，仅对成功完成的任务收费。",
-      "source": "The Next Web",
-      "url": "https://thenextweb.com/news/rival-security-10m-seed-pay-per-success-ai-agents",
-      "publishedAt": "2026-12-01 01:24"
-     },
-     {
-      "title": "AI客服智能体公司Ace Waves完成1000万美元融资",
-      "body": "11月30日，总部位于立陶宛的AI客服智能体公司Ace Waves宣布完成1000万美元融资，3VC、DIG Ventures、FJ Labs等参投；公司成立于2025年，约120个消费品牌使用其平台，资金将用于扩充伦敦团队及工程与产品团队。",
-      "source": "Unite.AI",
-      "url": "https://www.unite.ai/ace-waves-secures-10m-round-to-scale-ai-agent-operations-in-us-and-uk/",
-      "publishedAt": "2026-11-30 20:19"
+      "title": "物流AI智能体公司Augment完成1亿美元B轮融资",
+      "body": "12月1日，面向货运与分销行业的AI智能体公司Augment宣布完成1亿美元B轮融资，由Generation Investment Management领投，Redpoint、8VC、Shopify Ventures等老股东跟投，累计融资达2.1亿美元；公司称今年以来收入增长20倍，未披露估值。（FreightWaves）",
+      "source": "FreightWaves",
+      "url": "https://www.freightwaves.com/news/augment-raises-100-million-to-expand-ai-agents-across-freight-and-distribution",
+      "publishedAt": "2026-12-02 05:11"
      }
     ]
    }

@@ -1,0 +1,92 @@
+{
+ "date": "2026-12-02",
+ "updatedAt": "2026-12-02T07:38:56+08:00",
+ "categories": {
+  "model": "大模型产业",
+  "app": "AI应用产业",
+  "funding": "投融资动态"
+ },
+ "disclaimer": "公开资料整理，不涉及投资意见",
+ "batches": [
+  {
+   "slot": "morning",
+   "label": "早间 08:00",
+   "fetchedAt": "2026-12-02T07:38:56+08:00",
+   "window": [
+    "2026-12-01T20:00+08:00",
+    "2026-12-02T07:38+08:00"
+   ],
+   "categories": {
+    "model": [
+     {
+      "title": "亚马逊发布首个开放权重模型Ergo，参数达1.1万亿",
+      "body": "12月1日，亚马逊在AWS re:Invent上发布开放权重模型Amazon Ergo，主打智能体编程与专业办公任务，采用1.1万亿参数混合专家架构、每token激活550亿参数；在Bedrock上定价为每百万输入/输出token 1美元/3美元，许可允许免费运行、微调、修改和再分发。（IT Pro）",
+      "source": "IT Pro",
+      "url": "https://www.itpro.com/artificial-intelligence/generative-ai/aws-unveils-amazon-ergo-a-new-open-weight-ai-model-for-agentic-coding-tasks",
+      "publishedAt": "2026-12-02 01:45"
+     },
+     {
+      "title": "英伟达联合SpaceX发布太空算力平台Kyber Galaxy",
+      "body": "12月1日，英伟达在华盛顿GTC大会发布与SpaceX联合设计的Kyber Galaxy，即面向轨道计算的Vera Rubin NVL72，算力密度与地面版相同、体积约为其三分之一，首次部署计划于2027年；同时推出开源地理空间基础模型工具包GeoNeMo。（Via Satellite）",
+      "source": "Via Satellite",
+      "url": "https://www.satellitetoday.com/technology/2026/12/01/nvidia-debuts-computing-platform-for-space-working-with-spacex/",
+      "publishedAt": "2026-12-02 06:06"
+     },
+     {
+      "title": "亚马逊推出推理芯片Trainium3SR，Trainium4明年下半年推出",
+      "body": "12月1日，亚马逊发布推理芯片Trainium3SR，Ergo Turbo模式在其上输出速度最高达每秒2200个token，目前为有限预览；Ergo在Bedrock上常规输出速度超过每秒400个token。亚马逊称Trainium4预计2027年下半年推出，计算性能为Trainium3的10倍。（Tbreak）",
+      "source": "Tbreak",
+      "url": "https://tbreak.com/amazon-ergo-open-weight-ai-model-trainium3sr/",
+      "publishedAt": "2026-12-02 02:31"
+     },
+     {
+      "title": "英伟达CFO：未见AI资本开支见顶迹象，需求仍超供给",
+      "body": "12月1日，英伟达CFO Colette Kress在瑞银投资者活动上表示，没有数据显示超大规模云厂商的AI资本开支将在2027年或2028年见顶，云厂商反馈需求仍超过供给，出口管制并未对公司造成实质影响。（财闻）",
+      "source": "财闻",
+      "url": "http://k.sina.com.cn/article_5953740931_162dee083067046xpg.html",
+      "publishedAt": "2026-12-01"
+     },
+     {
+      "title": "谷歌拟扩大TPU第三方分销，已与甲骨文等合作",
+      "body": "12月2日，谷歌AI基础设施负责人Amin Vahdat表示，谷歌已与甲骨文及黑石支持的Crux AI合作销售TPU芯片，预计未来将建立更多第三方分销合作伙伴关系，与英伟达展开竞争。（财联社）",
+      "source": "财联社",
+      "url": "http://finance.sina.com.cn/roll/2026-12-02/doc-inkasitw9556300.shtml",
+      "publishedAt": "2026-12-02"
+     }
+    ],
+    "app": [
+     {
+      "title": "AWS推出智能体规则引擎Greenlight与Bedrock Gateway",
+      "body": "12月1日，AWS在re:Invent发布Greenlight预览版，可将自然语言规则转为确定性规则并在智能体外部拦截违规操作，达美航空等计划采用，Salesforce、ServiceNow将接入；同时推出Bedrock Gateway，支持按用户设消费上限并按任务复杂度智能选择模型，AWS称成本可降40%至50%。（Tbreak）",
+      "source": "Tbreak",
+      "url": "https://tbreak.com/aws-reinvent-2026-keynote-announcements-matt-garman/",
+      "publishedAt": "2026-12-02 00:55"
+     },
+     {
+      "title": "CrowdStrike扩大与AWS战略合作，布局AI应用安全",
+      "body": "美东时间12月1日，CrowdStrike在AWS re:Invent 2026期间宣布扩大与AWS的战略合作，将在技术、投资和市场推广方面投入数十亿美元级资源，共同布局AI应用安全；双方此前已互为客户。（财联社）",
+      "source": "财联社",
+      "url": "http://k.sina.com.cn/article_5953466437_162dab0450670bj64r.html",
+      "publishedAt": "2026-12-02"
+     }
+    ],
+    "funding": [
+     {
+      "title": "AI数据公司Eon获2.5亿美元融资，估值70亿美元",
+      "body": "12月1日，云备份及AI数据公司Eon宣布完成2.5亿美元融资，估值70亿美元，由Georgian领投，红杉资本、Lightspeed、Greenoaks和Elad Gil等老股东跟投；约一年前其3亿美元D轮估值为40亿美元。公司称已有500家企业使用其产品。（TechCrunch）",
+      "source": "TechCrunch",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ai-data-startup-eon-raises-193852101.html",
+      "publishedAt": "2026-12-02 03:38"
+     },
+     {
+      "title": "物流AI智能体公司Augment完成1亿美元B轮融资",
+      "body": "12月1日，面向货运与分销行业的AI智能体公司Augment宣布完成1亿美元B轮融资，由Generation Investment Management领投，Redpoint、8VC、Shopify Ventures等老股东跟投，累计融资达2.1亿美元；公司称今年以来收入增长20倍，未披露估值。（FreightWaves）",
+      "source": "FreightWaves",
+      "url": "https://www.freightwaves.com/news/augment-raises-100-million-to-expand-ai-agents-across-freight-and-distribution",
+      "publishedAt": "2026-12-02 05:11"
+     }
+    ]
+   }
+  }
+ ]
+}
